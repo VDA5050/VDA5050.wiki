@@ -1,3 +1,3 @@
 This repository is maintained by the [Institute for Material Handling and Logistics](https://www.ifl.kit.edu/english/index.php) at the [Karlsruher Institute of Technology](https://www.kit.edu/english/index.php). The funding is kindly provided by the [VDA](https://www.vda.de/en) and [VDMA](https://www.vdma.org/).
 
-The Code of Conduct for contributing to this repository can be accessed at [https://www.comp.kit.edu/downloads/2017%2005%2010_Code%20of%20Conduct.pdf](https://www.comp.kit.edu/downloads/2017%2005%2010_Code%20of%20Conduct.pdf).
+The Code of Conduct for contributing to this repository can be accessed at [the KIT web presence](https://www.comp.kit.edu/downloads/2017%2005%2010_Code%20of%20Conduct.pdf).
